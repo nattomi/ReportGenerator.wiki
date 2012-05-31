@@ -2,7 +2,7 @@
 	<alphalist> and it's subnodes <alphanode>
 
   <alphalist 
-  lang="german"
+  lang="german">
   	- language used in the list
 	<alphanode 
 	alphaID="2.1.01"" 
