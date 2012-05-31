@@ -1,13 +1,10 @@
-	alphaliste.XML consists only of 
+	alphalist.XML consists only of 
 	<alphalist> and it's subnodes <alphanode>
 
------------------
   <alphalist 
   lang="german"
   	- language used in the list
   >
-
-----------------
 	<alphanode 
 	alphaID="2.1.01"" 
 		-	unique ID for each "discretionary clauses" (Kannbestimmung)
