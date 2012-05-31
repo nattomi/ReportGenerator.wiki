@@ -4,7 +4,6 @@
   <alphalist 
   lang="german"
   	- language used in the list
-  >
 	<alphanode 
 	alphaID="2.1.01"" 
 		-	unique ID for each "discretionary clauses" (Kannbestimmung)
