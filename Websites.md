@@ -1,2 +1,2 @@
-[Development site ](http://potgrad.nck.ggki.hu/otulea) -- mainly used for demonstrating new improvements in code. This is the primal site, but currently not available because the hosting server is not connected to the www due to network problems. I'm aware of the problem and working on it. 
-[Mirror of development site ](http://tao.zmml.uni-bremen.de/otulea) -- usually not as up-to-date as the primary site
+* [Development site ](http://potgrad.nck.ggki.hu/otulea) -- mainly used for demonstrating new improvements in code. This is the primal site, but currently not available because the hosting server is not connected to the www due to network problems. I'm aware of the problem and working on it. 
+* [Mirror of development site ](http://tao.zmml.uni-bremen.de/otulea) -- usually not as up-to-date as the primary site
