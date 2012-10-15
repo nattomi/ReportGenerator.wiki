@@ -1,2 +1,2 @@
-* [Development site ](http://potgrad.nck.ggki.hu/otulea) -- mainly used for demonstrating new improvements in code. This is the primal site.
+* [Development site ](http://geodata.ggki.hu/otulea) -- mainly used for demonstrating new improvements in code. This is the primal site. It was moved to a new server recently. The old server is still alive, but won't be updated anymore [Old development site](http://potgrad.nck.ggki.hu/otulea)
 * [Mirror of development site ](http://tao.zmml.uni-bremen.de/otulea) -- usually not as up-to-date as the primary site
