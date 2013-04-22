@@ -1,1 +1,1 @@
-![Strategy for teacher report generation, 2013-04-22](http://storage.ggki.hu/~nattomi/otulea/teacherreport_20130422.png)
+![Strategy for teacher report generation, 2013-04-22](http://storage.ggki.hu/~nattomi/otulea/teacher_report_20130422.png)
