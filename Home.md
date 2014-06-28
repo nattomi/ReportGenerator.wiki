@@ -3,7 +3,7 @@
 
 ## Report generation
 Report generation is a process consisting of the following steps:
-a) Load content of input data sources (such as .xml files) into memory
-b) Extract information to be reported
+1. Load content of input data sources (such as .xml files) into memory
+2. Extract information to be reported
 c) Organize information to be reported into a structured form (such as .xml or .tex files)
 d) If needed, run external program (such as pdflatex) to process the output of c)
