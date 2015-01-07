@@ -1,5 +1,5 @@
 ## Introduction
-[otu.lear](http://github.com/nattomi/otulear) is a module of the more complex [otu.lea](http://workforce.zmml.uni-bremen.de/) project. It is used for generating plain text and pdf reports about the performance of the users of the main [otulea](http://www.ifeb.uni-bremen.de/otulea/reaApplication.html) test-taking application. Report generation is currently done by the R/PHP scripts located in [nattomi/otulear/scripts](http://github.com/nattomi/otulear/tree/master/scripts). However, as otu.lear originally started as an R package, another [folder](http://github.com/nattomi/otulear/tree/master/otulea) exists -- although at the moment it's not developed further, we decided to keep it in master for a while.
+[ReportGenerator](http://github.com/nattomi/ReportGenerator) is a module of the more complex [otu.lea](http://otulea.uni-bremen.de/) project. It is used for generating plain text and pdf reports about the performance of the users of the main [otulea](http://www.ifeb.uni-bremen.de/otulea/reaApplication.html) test-taking application. Report generation is currently done by the R/PHP scripts located in [nattomi/ReportGenerator/scripts](http://github.com/nattomi/ReportGenerator/tree/master/scripts).
 
 ## Report generation
 Report generation is a process consisting of the following steps:
